@@ -8,7 +8,7 @@
   <title>Aayush Sakariya</title>
   <meta name="title" content="Aayush Sakariya" />
   <meta name="description"
-    content="Aayush Sakariya — B.Tech. AI & Data Science at IIT Jodhpur. Systems, Bitcoin protocols, cryptography, and quantitative research." />
+        content="Aayush Sakariya -> Compilers, Fuzzing, Distributed Systems, and Post-Quantum Cryptography." />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -17,105 +17,95 @@
 </head>
 
 <body>
-  <main>
-    <h1>Hello, I am <span class="primary">Aayush Sakariya</span></h1>
+<main>
+  <h1>Hello, I am <span class="primary">Aayush Sakariya</span></h1>
 
+  <p>
+    Compilers, Distributed Systems, Fuzzing &amp; Post-Quantum stuff.<br>
+    Undergraduate in AI &amp; Data Science at <strong>IIT Jodhpur</strong>.
+  </p>
+
+  <p>
+    Currently working on
+    <span class="highlighted"><a href="https://github.com/AlphaSparrow/vexor" target="_blank" rel="noreferrer">Vexor</a></span>
+    and
+    <span class="highlighted"><a href="https://github.com/AlphaSparrow/dynacc" target="_blank" rel="noreferrer">DynaCC</a></span>
+  </p>
+
+  <p>
+    Previously built <a href="https://morlo.app" target="_blank" rel="noreferrer">Morlo</a>,
+    a voice-first cognitive workspace made to compress planning overhead, structure
+    scattered thoughts, and scale progress seamlessly over multiple domains.
+  </p>
+
+  <blockquote>
     <p>
-      Second-year B.Tech. undergraduate in AI &amp; Data Science at
-      <strong>IIT Jodhpur</strong>, focused on systems programming,
-      networks, compilers, Bitcoin protocols, and cryptography.
+      <a href="mailto:theaayushsakariya@gmail.com">theaayushsakariya@gmail.com</a> |
+      <a href="https://github.com/AlphaSparrow" target="_blank" rel="noreferrer">github</a> |
+      <a href="https://linkedin.com/in/aayushsakariya" target="_blank" rel="noreferrer">linkedin</a> |
+      <a href="https://morlo.app" target="_blank" rel="noreferrer">morlo.app</a>
     </p>
+  </blockquote>
 
-    <p>
-      Currently building <span class="highlighted"><a href="#projects">Katamoto</a></span>
-      (STARK verification in Bitcoin Script via Taproot &amp; <code>OP_CAT</code>) and
-      <span class="highlighted"><a href="#projects">Obsidian</a></span>
-      (quantitative research &amp; crypto trading platform).
-    </p>
+  <a href="#projects" class="heading">
+    <h2 id="projects">projects</h2>
+  </a>
+  <ul>
+    <li>
+      <strong>Katamoto</strong> -> Modular Rust framework for STARK proof verification in
+      Bitcoin Script using Taproot and <code>OP_CAT</code>.
+    </li>
+    <li>
+      <a href="https://github.com/AlphaSparrow/dynacc" target="_blank" rel="noreferrer">DynaCC</a> ->
+      Dynamic distributed C/C++ compilation system for hermetic builds across heterogenous compute nodes.
+    </li>
+    <li>
+      <a href="https://github.com/AlphaSparrow/vexor" target="_blank" rel="noreferrer">Vexor</a> ->
+      Execution-path differential analysis framework for auditing LLM inference stability and non-determinism.
+    </li>
+    <li>
+      <strong>Obsidian</strong> -> Algorithmic crypto-asset research, signal extraction, and backtesting platform.
+    </li>
+    <li>
+      <a href="https://morlo.app" target="_blank" rel="noreferrer">Morlo</a> ->
+      Intelligent To-Do list to think, grow & work faster
+    </li>
+    <li>
+      <strong>PulseBoard</strong> -> Custom college mail organizer for automated triage, filtering, and inbox workflows.
+    </li>
+  </ul>
 
-    <p>
-      Previously built <a href="https://morlo.app" target="_blank" rel="noreferrer">Morlo</a>
-      (Next.js, TypeScript, Supabase) and a 12.7k-LOC campus mobile &amp; backend system at
-      Devlup Labs using React Native (Expo), Node.js, MongoDB, and Llama 3.1 8B.
-    </p>
+  <a href="#open-source" class="heading">
+    <h2 id="open-source">open source</h2>
+  </a>
+  <ul>
+    <li>
+      <strong>LLVM / MLIR</strong> -> Contributing to compiler infrastructure, focusing on MLIR dialect parsing,
+      quantization internals, and IR transformation passes.
+    </li>
+    <li>
+      <strong>Bitcoin Ecosystem</strong> -> Working with ASMap data validation and tooling in
+      <code>bitcoin-core/asmap-data</code> alongside differential fuzzing harnesses in <code>bitcoinfuzz</code>.
+    </li>
+    <li>
+      <strong>U.S. Naval Research Laboratory</strong> -> Contributing to open-source network protocol engineering,
+      reliable multicast transport, and simulation tooling.
+    </li>
+    <li>
+      <strong>Build Systems &amp; ML</strong> -> Exploring <strong>Bazel</strong> build architectures and
+      supporting <strong>Xerj Organisation</strong> on ML pipeline engineering.
+    </li>
+  </ul>
 
-    <blockquote>
-      <p>
-        <a href="mailto:theaayushsakariya@gmail.com">theaayushsakariya@gmail.com</a> |
-        <a href="https://github.com/AlphaSparrow" target="_blank" rel="noreferrer">github</a> |
-        <a href="https://linkedin.com/in/aayushsakariya" target="_blank" rel="noreferrer">linkedin</a> |
-        <a href="https://morlo.app" target="_blank" rel="noreferrer">morlo.app</a>
-      </p>
-    </blockquote>
-
-    <a href="#projects" class="heading">
-      <h2 id="projects">projects</h2>
-    </a>
-    <ul>
-      <li>
-        <strong>Katamoto</strong> (Rust, Bitcoin Script, Taproot, STARKs) — Modular Rust
-        framework investigating STARK proof verification in Bitcoin Script using Taproot and
-        <code>OP_CAT</code>: finite-field arithmetic, Circle FRI, Merkle verification, and
-        Tapscript-aware witness execution.
-      </li>
-      <li>
-        <strong>Obsidian</strong> (Python, C++, Quantitative Research) — Financial research
-        and crypto trading platform spanning market data, behavioral signals, leakage-safe
-        features, ML classification, backtesting, and portfolio risk analysis.
-      </li>
-      <li>
-        <strong>QuantDesk</strong> (Python, C++, FastAPI, CVXPY) — Portfolio-optimization and
-        backtesting platform for Nifty 50 equities with six optimizers (Min-Variance, Max Sharpe,
-        Risk Parity, HRP, Black-Litterman, CVaR), Ledoit-Wolf &amp; RMT-cleaned covariance, and
-        zero lookahead bias.
-      </li>
-      <li>
-        <a href="https://morlo.app" target="_blank" rel="noreferrer">Morlo</a> (Next.js,
-        TypeScript, Supabase) — Voice-first productivity application for rapid task capture,
-        reminders, and calendar workflows.
-      </li>
-      <li>
-        <strong>Campus App @ Devlup Labs</strong> (React Native, Expo, Node.js, MongoDB) —
-        100+ source files (~12,700 LOC) with Gmail REST API + Llama 3.1 8B email-to-calendar
-        ingestion, JWT, Google OAuth 2.0, Push Notifications, SendGrid, and Cloudinary.
-      </li>
-    </ul>
-
-    <a href="#open-source" class="heading">
-      <h2 id="open-source">open source</h2>
-    </a>
-    <ul>
-      <li>600+ GitHub contributions across open-source repositories.</li>
-      <li>
-        Merged pull requests to <strong>Bitcoin ASMap</strong> and <strong>Bitcoin Fuzz</strong>;
-        exploring <strong>Bitcoin Dev Kit (BDK)</strong>.
-      </li>
-      <li>
-        Received a helping reference from <strong>Xerj Foundation</strong> for an exceptional PR
-        in <strong>Obsidian</strong>.
-      </li>
-    </ul>
-
-    <a href="#stack" class="heading">
-      <h2 id="stack">stack</h2>
-    </a>
-    <ul>
-      <li><strong>Languages:</strong> C++, Rust, Python, TypeScript, JavaScript, SQL</li>
-      <li><strong>Backend &amp; App:</strong> Node.js, Express.js, FastAPI, Next.js, React Native, Expo, REST APIs</li>
-      <li><strong>Data &amp; Tools:</strong> PostgreSQL, MongoDB, Supabase, CVXPY, Git, Linux</li>
-      <li><strong>Core &amp; Domains:</strong> OS, Computer Networks, Distributed Systems, DSA, Bitcoin Script, Taproot,
-        STARKs, Quantitative Research</li>
-    </ul>
-
-    <a href="#contact" class="heading">
-      <h2 id="contact">contact</h2>
-    </a>
-    <p>
-      Reach me at <a href="mailto:theaayushsakariya@gmail.com">theaayushsakariya@gmail.com</a>,
-      <a href="https://github.com/AlphaSparrow" target="_blank" rel="noreferrer">GitHub</a>, or
-      <a href="https://linkedin.com/in/aayushsakariya" target="_blank" rel="noreferrer">LinkedIn</a>.
-    </p>
-  </main>
+  <a href="#contact" class="heading">
+    <h2 id="contact">contact</h2>
+  </a>
+  <p>
+    Reach me at <a href="mailto:theaayushsakariya@gmail.com">theaayushsakariya@gmail.com</a>,
+    <a href="https://github.com/AlphaSparrow" target="_blank" rel="noreferrer">GitHub</a>, or
+    <a href="https://linkedin.com/in/aayushsakariya" target="_blank" rel="noreferrer">LinkedIn</a>.
+  </p>
+</main>
 </body>
 
 </html>
